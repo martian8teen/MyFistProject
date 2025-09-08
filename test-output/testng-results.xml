@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="17" passed="16" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-30T15:22:32 IST" name="Suite" finished-at="2025-08-30T15:25:59 IST" duration-ms="206495">
+    <groups>
+    </groups>
+    <test started-at="2025-08-30T15:22:32 IST" name="Test" finished-at="2025-08-30T15:25:59 IST" duration-ms="206495">
+      <class name="test.Register">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:24:19 IST" name="setup" finished-at="2025-08-30T15:24:27 IST" duration-ms="7428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringUsingMandatoryFile()[pri:1, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:24:27 IST" name="verifyRegisteringUsingMandatoryFile" finished-at="2025-08-30T15:24:34 IST" duration-ms="7015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringUsingMandatoryFile -->
+        <test-method is-config="true" signature="close()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:24:34 IST" name="close" finished-at="2025-08-30T15:24:34 IST" duration-ms="713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:24:34 IST" name="setup" finished-at="2025-08-30T15:24:41 IST" duration-ms="7110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringUsingAllFiles()[pri:2, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:24:41 IST" name="verifyRegisteringUsingAllFiles" finished-at="2025-08-30T15:24:49 IST" duration-ms="7963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringUsingAllFiles -->
+        <test-method is-config="true" signature="close()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:24:49 IST" name="close" finished-at="2025-08-30T15:24:50 IST" duration-ms="659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:24:50 IST" name="setup" finished-at="2025-08-30T15:24:57 IST" duration-ms="6889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringAccountBYSelectingYesNewsletterOption()[pri:3, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:24:57 IST" name="verifyRegisteringAccountBYSelectingYesNewsletterOption" finished-at="2025-08-30T15:25:10 IST" duration-ms="12992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringAccountBYSelectingYesNewsletterOption -->
+        <test-method is-config="true" signature="close()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:25:10 IST" name="close" finished-at="2025-08-30T15:25:11 IST" duration-ms="785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:25:11 IST" name="setup" finished-at="2025-08-30T15:25:18 IST" duration-ms="7315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringUsingAllFields()[pri:4, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:25:18 IST" name="verifyRegisteringUsingAllFields" finished-at="2025-08-30T15:25:27 IST" duration-ms="8989" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringUsingAllFields -->
+        <test-method is-config="true" signature="close()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:25:27 IST" name="close" finished-at="2025-08-30T15:25:28 IST" duration-ms="659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:25:28 IST" name="setup" finished-at="2025-08-30T15:25:35 IST" duration-ms="7376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPrivacyPolicySelectionStatusInRegisterAccountPage()[pri:5, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:25:35 IST" name="verifyPrivacyPolicySelectionStatusInRegisterAccountPage" finished-at="2025-08-30T15:25:35 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPrivacyPolicySelectionStatusInRegisterAccountPage -->
+        <test-method is-config="true" signature="close()[pri:0, instance:test.Register@6ed3ccb2]" started-at="2025-08-30T15:25:35 IST" name="close" finished-at="2025-08-30T15:25:36 IST" duration-ms="729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- test.Register -->
+      <class name="test.Search">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:36 IST" name="setUp" finished-at="2025-08-30T15:25:41 IST" duration-ms="5356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySearchingWithAnExistingProductName()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:41 IST" name="verifySearchingWithAnExistingProductName" finished-at="2025-08-30T15:25:43 IST" duration-ms="1671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchingWithAnExistingProductName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:43 IST" name="tearDown" finished-at="2025-08-30T15:25:44 IST" duration-ms="837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:44 IST" name="setUp" finished-at="2025-08-30T15:25:49 IST" duration-ms="4993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySearchingWithAnNonExistingProdect()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:49 IST" name="verifySearchingWithAnNonExistingProdect" finished-at="2025-08-30T15:25:51 IST" duration-ms="1829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchingWithAnNonExistingProdect -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:51 IST" name="tearDown" finished-at="2025-08-30T15:25:51 IST" duration-ms="767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:51 IST" name="setUp" finished-at="2025-08-30T15:25:56 IST" duration-ms="4905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifysearchingwithoutProduct()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:56 IST" name="verifysearchingwithoutProduct" finished-at="2025-08-30T15:25:58 IST" duration-ms="1741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifysearchingwithoutProduct -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.Search@1a677343]" started-at="2025-08-30T15:25:58 IST" name="tearDown" finished-at="2025-08-30T15:25:59 IST" duration-ms="709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.Search -->
+      <class name="test.Login">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:22:37 IST" name="setup" finished-at="2025-08-30T15:22:48 IST" duration-ms="10535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationUsingValidCredentials(java.util.HashMap)[pri:1, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:22:48 IST" name="verifyLoginTheApplicationUsingValidCredentials" data-provider="ValidCredentialSupplier" finished-at="2025-08-30T15:22:51 IST" duration-ms="3606" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Email=elavarasanmahi6@gmail.com, Password=Password}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationUsingValidCredentials -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:22:51 IST" name="tearOut" finished-at="2025-08-30T15:22:52 IST" duration-ms="704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:22:52 IST" name="setup" finished-at="2025-08-30T15:23:00 IST" duration-ms="8380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationUsingValidCredentials(java.util.HashMap)[pri:1, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:00 IST" name="verifyLoginTheApplicationUsingValidCredentials" data-provider="ValidCredentialSupplier" finished-at="2025-08-30T15:23:04 IST" duration-ms="3454" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Email=elavarasanmahi7@gmail.com, Password=Password}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationUsingValidCredentials -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:04 IST" name="tearOut" finished-at="2025-08-30T15:23:05 IST" duration-ms="873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:05 IST" name="setup" finished-at="2025-08-30T15:23:12 IST" duration-ms="7126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationUsingValidCredentials(java.util.HashMap)[pri:1, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:12 IST" name="verifyLoginTheApplicationUsingValidCredentials" data-provider="ValidCredentialSupplier" finished-at="2025-08-30T15:23:15 IST" duration-ms="3142" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Email=elavarasanmahi8@gmail.com, Password=Password}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationUsingValidCredentials -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:15 IST" name="tearOut" finished-at="2025-08-30T15:23:16 IST" duration-ms="722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:16 IST" name="setup" finished-at="2025-08-30T15:23:23 IST" duration-ms="7189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationUsingValidCredentials(java.util.HashMap)[pri:1, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:23 IST" name="verifyLoginTheApplicationUsingValidCredentials" data-provider="ValidCredentialSupplier" finished-at="2025-08-30T15:23:26 IST" duration-ms="3145" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Email=elavarasanmahi9@gmail.com, Password=Password}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationUsingValidCredentials -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:26 IST" name="tearOut" finished-at="2025-08-30T15:23:27 IST" duration-ms="736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:27 IST" name="setup" finished-at="2025-08-30T15:23:34 IST" duration-ms="6856" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationUsingValidCredentials(java.util.HashMap)[pri:1, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:34 IST" name="verifyLoginTheApplicationUsingValidCredentials" data-provider="ValidCredentialSupplier" finished-at="2025-08-30T15:23:37 IST" duration-ms="3359" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Email=elavarasanmahi10@gmail.com, Password=Password}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationUsingValidCredentials -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:37 IST" name="tearOut" finished-at="2025-08-30T15:23:38 IST" duration-ms="665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:38 IST" name="setup" finished-at="2025-08-30T15:23:45 IST" duration-ms="7127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationUsingNonVaildCredentials()[pri:2, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:45 IST" name="verifyLoginTheApplicationUsingNonVaildCredentials" finished-at="2025-08-30T15:23:46 IST" duration-ms="1424" status="FAIL">
+          <exception class="java.lang.IllegalArgumentException">
+            <message>
+              <![CDATA[Keys to send should be a not null CharSequence]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy15.sendKeys(Unknown Source)
+at org.util.ElementUtiles.enterTextIntoElement(ElementUtiles.java:36)
+at org.pages.LoginPage.EnterPassword(LoginPage.java:33)
+at test.Login.verifyLoginTheApplicationUsingNonVaildCredentials(Login.java:54)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationUsingNonVaildCredentials -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:47 IST" name="tearOut" finished-at="2025-08-30T15:23:48 IST" duration-ms="871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:48 IST" name="setup" finished-at="2025-08-30T15:23:55 IST" duration-ms="7066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationUsingnonValidEmailandValidPassword()[pri:3, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:55 IST" name="verifyLoginTheApplicationUsingnonValidEmailandValidPassword" finished-at="2025-08-30T15:23:58 IST" duration-ms="2994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationUsingnonValidEmailandValidPassword -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:58 IST" name="tearOut" finished-at="2025-08-30T15:23:58 IST" duration-ms="722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:23:58 IST" name="setup" finished-at="2025-08-30T15:24:05 IST" duration-ms="7091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationUsingnValidEmailandnonValidPassword()[pri:4, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:24:05 IST" name="verifyLoginTheApplicationUsingnValidEmailandnonValidPassword" finished-at="2025-08-30T15:24:08 IST" duration-ms="3054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationUsingnValidEmailandnonValidPassword -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:24:08 IST" name="tearOut" finished-at="2025-08-30T15:24:09 IST" duration-ms="654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:24:09 IST" name="setup" finished-at="2025-08-30T15:24:16 IST" duration-ms="7361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginTheApplicationWithoutEnteringCredentials()[pri:4, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:24:16 IST" name="verifyLoginTheApplicationWithoutEnteringCredentials" finished-at="2025-08-30T15:24:18 IST" duration-ms="1828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginTheApplicationWithoutEnteringCredentials -->
+        <test-method is-config="true" signature="tearOut()[pri:0, instance:test.Login@5b7a5baa]" started-at="2025-08-30T15:24:18 IST" name="tearOut" finished-at="2025-08-30T15:24:19 IST" duration-ms="782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearOut -->
+      </class> <!-- test.Login -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
